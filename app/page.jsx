@@ -18,9 +18,19 @@ export default function Home() {
         </Reveal>
         <Reveal delay={0.3}>
           <p className="text-muted-foreground leading-relaxed mb-8">
-            I'm a Security Researcher @ Georgia Tech, with interests in penetration testing, AI security research, and software development.
-            Current resaercher at CyFI Lab, working on detecting architectural backdoors in state-of-the-art models.
-            Previous at NASA and currently working on PostgreSQL database security
+            I work on AI security, AI safety and alignment, and ML systems — keeping AI models, agents,
+            and robots safe and secure after they're deployed. I'm a Member of Technical Staff for
+            AI Security &amp; Safety at Lila Sciences and an ECE student at Georgia Tech, where I research
+            architectural backdoors at the Cyber Forensics Innovation Lab (advised by Dr. Brendan
+            Saltaformaggio) and elastic ML systems with the Systems for AI Lab.
+          </p>
+        </Reveal>
+        <Reveal delay={0.4}>
+          <p className="text-muted-foreground leading-relaxed mb-8">
+            My recent work includes FAULT (published at ACM CCS 2026), SWERVE (submitted to OSDI), and
+            ElasticVLA (submitted to RSS). Previously I worked on security engineering at Capital One,
+            AI research at NASA Ames, and simulation at the Air Force Research Laboratory, and I lead
+            GreyHat, Georgia Tech's competitive CTF team.
           </p>
         </Reveal>
         <Reveal delay={0.45}>

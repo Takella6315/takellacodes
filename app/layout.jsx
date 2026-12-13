@@ -37,9 +37,9 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: "Teja Akella | Computer Engineering Student @ Georgia Tech",
+    title: "Teja Akella | AI Security Researcher",
     description:
-      "Computer Engineering student specializing in Cybersecurity, Systems & Architecture. AI Security Research Intern at Georgia Tech CyFI Lab. Former Software Engineer Intern at NASA Ames Research Center. Building innovative solutions in AI security, full-stack development, and distributed systems.",
+      "AI security, AI safety and alignment, and ML systems researcher. Member of Technical Staff for AI Security & Safety at Lila Sciences and ECE student at Georgia Tech (Cyber Forensics Innovation Lab, Systems for AI Lab). Published at ACM CCS 2026; previously at Capital One and NASA Ames Research Center.",
   },
 };
 
